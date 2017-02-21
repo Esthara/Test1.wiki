@@ -1,1 +1,1 @@
-this isn't a link:https://github.com/Esthara/Test1.wiki.git
+this isn't a link:https://github.com/Esthara/Test1/wiki
